@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BROU STEVEN - Développeur Frontend</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-white">
+    <header class="container mx-auto px-6 py-16 md:py-32">
+        <div class="flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <h1 class="hero-title text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
+                    aria-label="Brou Steven, développeur frontend">
+                    BROU <span class="text-cyan-300">STEVEN</span>
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-medium mb-10 text-cyan-100 leading-relaxed"
+                    aria-label="Développeur frontend passionné">
+                    Développeur frontend passionné par les interfaces modernes, l'accessibilité et les expériences web
+                    fluides.
+                </h2>
+                <a href="#projets"
+                    class="cta-button inline-block bg-cyan-400 hover:bg-cyan-300 text-gray-900 font-semibold px-8 py-3 rounded-lg"
+                    aria-label="Voir mes projets">
+                    Voir mes projets
+                </a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="https://cdn-icons-png.flaticon.com/512/3242/3242257.png"
+                    alt="Illustration de développement web" class="hero-image w-64 md:w-80 lg:w-96" aria-hidden="true">
+            </div>
+        </div>
+    </header>
+    <script>
+        // Smooth scrolling for the CTA button
+        document.querySelector('a[href="#projets"]').addEventListener('click', function (e) {
+            e.preventDefault();
+            // In a real scenario, this would scroll to the projects section
+            alert("Dans une page complète, cela ferait défiler vers la section projets.");
+        });
+    </script>
+</body>
+</html>
